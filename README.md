@@ -1,7 +1,7 @@
 # Hi there, I'm Yashika Soni 👋
 
 🎓 Software Engineering undergraduate | MERN Stack & Backend Developer  
-💼 Microsoft Learn Student Ambassador | Passionate about scalable, secure web applications
+💼 Open source contributor | Passionate about scalable, secure web applications
 
 ---
 
@@ -39,9 +39,8 @@ Strong foundation in DSA, OOP, system design, and real-world problem-solving.
 
 ---
 
-## 🌟 Open Source & Community
-- Contributed to open-source: bug fixes, feature additions, documentation improvements  
-- Microsoft Learn Student Ambassador (2025 – Present): workshops and mentoring  
+## 🌟 Open Source
+- Contributed to open-source: bug fixes, feature additions, documentation improvements    
 
 ---
 
